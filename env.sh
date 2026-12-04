@@ -1,0 +1,4 @@
+DBLOGIN="Yoann"
+DBPASSWORD="Azerty777"
+PRENOM="Yoann"
+AGE="18"
