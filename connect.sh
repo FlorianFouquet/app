@@ -1,4 +1,6 @@
-echo "Bonjour cher utilisateur !"
+echo "Bonjour gentil utilisateur !"
+echo "Répondez directement dans le terminal après les consignes suivantes :"
+
 read -p "Votre login : " LOGIN
 read -p "Votre mot de passe : " PASSWORD
 . env.sh
