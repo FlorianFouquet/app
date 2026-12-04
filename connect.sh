@@ -1,4 +1,4 @@
-echo "Bonjour gentil " $PSEUDO "!"
+echo "Bonjour gentil " $PSEUDO "! Bienvenu sur SuperAPP !"
 echo "Répondez directement dans le terminal après les consignes suivantes :"
 
 read -p "Votre login : " LOGIN
