@@ -1,4 +1,4 @@
-echo "Bonjour gentil utilisateur !"
+echo "Bonjour gentil " $PSEUDO "!"
 echo "Répondez directement dans le terminal après les consignes suivantes :"
 
 read -p "Votre login : " LOGIN
